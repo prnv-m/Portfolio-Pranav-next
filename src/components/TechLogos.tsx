@@ -73,7 +73,7 @@ export const techLogos = [
  
 ];
 
-export default function Home() {
+export default function TechLogos() {
   return (
     <div className="w-full relative">
       <LogoLoop 
@@ -85,12 +85,13 @@ export default function Home() {
         pauseOnHover
         scaleOnHover
         style={{
-          padding: '2rem 0',
+          padding: '5rem 0 2rem 0', 
           background: 'transparent',
           position: 'relative',
           zIndex: 10,
         }}
-        ariaLabel="Technology partners"/>
+        ariaLabel="Technology partners"
+      />
     </div>
   );
 }

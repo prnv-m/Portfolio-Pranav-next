@@ -30,9 +30,7 @@ export default function AboutSection() {
                 <span>full-stack developer</span>
               </PointerHighlight>
               {" "}skilled in building scalable{" "}
-              <PointerHighlight>
-                <span>AI solutions</span>
-              </PointerHighlight>
+              AI Solutions
               , automating analytics, and developing real-time web applications.
               Experienced with Python, C++, React, and cloud tools, I deliver impactful
               projects in{" "}
@@ -40,9 +38,7 @@ export default function AboutSection() {
                 <span>machine learning</span>
               </PointerHighlight>
               ,{" "}
-              <PointerHighlight>
-                <span>computer vision</span>
-              </PointerHighlight>
+              computer vision
               , and data-driven decision-making.
             </motion.div>
           </div>
