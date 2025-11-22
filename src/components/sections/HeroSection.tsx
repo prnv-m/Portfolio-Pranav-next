@@ -141,8 +141,10 @@ export default function HeroSection() {
       </div>
 
 
-      <div className="relative z-20 w-full bg-gradient-to-t from-black via-black/80 to-transparent pt-20 -mt-32 pb-0">
+      <div className="relative z-20 w-full bg-gradient-to-t from-black via-black/80 to-transparent pt-20 -mt-32 pb-0 pointer-events-none">
+        <div className="w-full pointer-events-auto">
         <TechLogos />
+        </div>
       </div>
     </section>
   );
