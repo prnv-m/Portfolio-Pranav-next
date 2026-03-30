@@ -6,7 +6,29 @@ import Link from "next/link";
 
 const timelineData = [
   {
-    title: "Aug. 2025 – Present",
+    title: "Jan 2026 – Present",
+    content: (
+      <div className="text-left">
+        <h3 className="text-xl font-bold text-white mb-1">Foundations & First Steps</h3>
+        <h4 className="text-md font-medium text-zinc-400 mb-4">
+          Human Resocia Japan &nbsp;|&nbsp; VIT Vellore
+        </h4>
+        <ul className="list-disc pl-5 space-y-2 text-zinc-300">
+          <li>
+            Joined <span className="text-white font-medium">Human Resocia Japan</span> as a Project Trainee, contributing to cross-cultural tech initiatives and gaining hands-on exposure to Japanese engineering practices and agile workflows.
+          </li>
+          <li>
+            Co-authored and published a <span className="text-white font-medium">patent for SecureBank</span> — a novel system for behavioral biometrics-based authentication in banking applications, recognized for its contribution to fraud prevention and Zero Trust security.
+          </li>
+          <li>
+            Graduated from <span className="text-white font-medium">VIT Vellore</span> with a B.Tech in Computer Science, capping four years of rigorous coursework, research, and project work that spanned systems programming, machine learning, and full-stack development.
+          </li>
+        </ul>
+      </div>
+    ),
+  },
+  {
+    title: "Aug 2025 – Dec 2025",
     content: (
       <div className="text-left">
         <h3 className="text-xl font-bold text-white mb-1">SecureBank</h3>

@@ -28,7 +28,7 @@ export default function EducationSection() {
                 <p className="text-zinc-400 mb-4 italic text-base/6">(Specialization in Data Science)</p>
               </div>
               <div>
-                <p className="text-green-400 font-medium mb-2 text-lg">CGPA: 9.20 / 10</p>
+                <p className="text-green-400 font-medium mb-2 text-lg">CGPA: 9.24 / 10</p>
                 <p className="text-zinc-500 text-base/6">Expected September 2026</p>
               </div>
             </div>
